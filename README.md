@@ -15,8 +15,7 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 </p>
 
 <p>
-  <a href="https://github.com/ErnestoRayas/Proyecto_Papeleria"><img src="https://img.shields.io/badge/MI_PROYECTO-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver mi proyecto" /></a>
-  <a href="https://open.spotify.com/track/6272S5nkbOvQDazRYq6muV"><img src="https://img.shields.io/badge/SPOTIFY-1DB954?style=for-the-badge&amp;logo=spotify&amp;logoColor=white" alt="Escuchar caperuza en Spotify" /></a>
+
 </p>
 
 <br clear="both" />
