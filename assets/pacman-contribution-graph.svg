@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="title desc">
+  <title id="title">Un poco de código, un poco de arcade</title><desc id="desc">Pac-Man recorre una cuadrícula de píxeles verdes</desc>
+  <rect width="900" height="176" rx="16" fill="#f5f8fc" stroke="#d5deeb" stroke-width="2"/>
+  <text x="28" y="36" fill="#4d5c72" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">CODE  ·  PLAY  ·  REPEAT</text>
+  <g fill="#9be9a8">
+    <rect x="28" y="57" width="14" height="14" rx="3"/><rect x="50" y="57" width="14" height="14" rx="3" fill="#40c463"/><rect x="72" y="57" width="14" height="14" rx="3" fill="#30a14e"/><rect x="94" y="57" width="14" height="14" rx="3" fill="#216e39"/>
+    <rect x="28" y="79" width="14" height="14" rx="3" fill="#40c463"/><rect x="50" y="79" width="14" height="14" rx="3" fill="#30a14e"/><rect x="72" y="79" width="14" height="14" rx="3"/><rect x="94" y="79" width="14" height="14" rx="3" fill="#40c463"/>
+    <rect x="28" y="101" width="14" height="14" rx="3" fill="#216e39"/><rect x="50" y="101" width="14" height="14" rx="3"/><rect x="72" y="101" width="14" height="14" rx="3" fill="#40c463"/><rect x="94" y="101" width="14" height="14" rx="3" fill="#30a14e"/>
+  </g>
+  <path d="M164 88h619" stroke="#b7c2d1" stroke-width="4" stroke-dasharray="4 17" stroke-linecap="round"/>
+  <circle cx="813" cy="88" r="39" fill="#f7df1e"/>
+  <path d="M813 88l34-18a39 39 0 0 1 0 36z" fill="#f5f8fc"/>
+  <circle cx="819" cy="63" r="4" fill="#1d2737"/>
+  <text x="28" y="147" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="14">JavaScript</text>
+  <text x="782" y="151" fill="#64748b" font-family="Segoe UI,Arial,sans-serif" font-size="13">READY!</text>
+</svg>
