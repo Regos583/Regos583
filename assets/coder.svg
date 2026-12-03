@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" role="img" aria-labelledby="title">
+  <title id="title">Programador con capucha e iniciales ER</title>
+  <defs>
+    <linearGradient id="hood" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#7457f5"/><stop offset="1" stop-color="#21b6c7"/></linearGradient>
+    <linearGradient id="shirt" x1="0" x2="1"><stop stop-color="#202d48"/><stop offset="1" stop-color="#334769"/></linearGradient>
+  </defs>
+  <circle cx="130" cy="130" r="124" fill="#101827" stroke="#33445f" stroke-width="5"/>
+  <path d="M48 222c7-49 38-77 82-77s75 28 82 77" fill="url(#shirt)"/>
+  <path d="M62 124c0-47 28-82 68-82s68 35 68 82v31c-14-18-38-29-68-29s-54 11-68 29z" fill="url(#hood)"/>
+  <ellipse cx="130" cy="128" rx="49" ry="55" fill="#d99b77"/>
+  <path d="M81 111c9-34 27-51 49-51s40 17 49 51c-16-12-32-18-49-18s-33 6-49 18z" fill="#192238"/>
+  <path d="M94 132h9m54 0h9" stroke="#192238" stroke-width="6" stroke-linecap="round"/>
+  <path d="M118 153q12 9 24 0" fill="none" stroke="#8d4e49" stroke-width="4" stroke-linecap="round"/>
+  <rect x="96" y="184" width="68" height="38" rx="12" fill="#101827" stroke="#516789" stroke-width="2"/>
+  <text x="130" y="211" fill="#dce7f7" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="800" text-anchor="middle">ER</text>
+</svg>
