@@ -21,23 +21,20 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <br clear="both" />
 
-### 🎮 SELECT YOUR GAME
+### ⚙️ Gears of War: E-Day
 
-<p align="center">PLAYER 1 // READY — ELIGE TU MISIÓN</p>
+<p align="center">
+  <img src="./assets/gears_of_war-_e_day_premium_edition_upgrade.webp" width="300" alt="Portada de Gears of War: E-Day Premium Upgrade" />
+</p>
 
-<table>
-  <tr>
-    <th align="center">⚙️ GEARS OF WAR: E-DAY</th>
-    <th align="center">🛡️ HALO</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://cdn.gearsofwar.com/gearsofwar/sites/2/2024/06/EDay_Logo_Media-66609119198c0.png" width="360" alt="Logo oficial de Gears of War: E-Day" /></td>
-    <td align="center"><img src="./assets/halo-game.svg" width="360" alt="Escena de ciencia ficción inspirada en Halo, con un soldado espacial y una luna con anillos" /></td>
-  </tr>
-</table>
+### 🎮 Halo — mini misión en bucle
+
+<p align="center">MODO ENTRENAMIENTO // MISION 01 // BUCLE INFINITO</p>
+
+<img src="./assets/halo-minigame.svg" width="100%" alt="Mini misión animada de ciencia ficción inspirada en Halo: soldado, objetivo móvil y disparo de plasma en bucle" />
 
 <p align="center"><b>▶ START GAME</b> &nbsp; · &nbsp; PLAYER 1 READY</p>
 
 <br />
 
-
+Aplicación web para una papelería: catálogo, carrito, favoritos, pedidos e inventario. Proyecto universitario en equipo con **React + Vite**, una **API Express** y **SQLite**.
