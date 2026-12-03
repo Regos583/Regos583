@@ -40,4 +40,4 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <br />
 
-Aplicación web para una papelería: catálogo, carrito, favoritos, pedidos e inventario. Proyecto universitario en equipo con **React + Vite**, una **API Express** y **SQLite**.
+
