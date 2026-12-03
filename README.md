@@ -28,7 +28,7 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 ### 🎮 Halo — mini misión en bucle
 
-<p align="center">MODO ENTRENAMIENTO // MISION 01 // BUCLE INFINITO</p>
+<p align="center">MODO ENTRENAMIENTO // MISION 01</p>
 
 <img src="./assets/halo-minigame.svg" width="100%" alt="Mini misión animada de ciencia ficción inspirada en Halo: soldado, objetivo móvil y disparo de plasma en bucle" />
 
