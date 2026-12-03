@@ -6,7 +6,6 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
   <img src="./assets/languages.svg" width="390" alt="Tecnologías de desarrollo web" />
 </p>
 
-<img align="right" src="./assets/coder.svg" width="130" alt="Ilustración de un programador con las iniciales JA" />
 
 ### Mi stack
 
