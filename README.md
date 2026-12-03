@@ -21,13 +21,9 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <br clear="both" />
 
-### Un poco de código, un poco de arcade 👾
+### Misión: nueva frontera 🚀
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/pacman-contribution-graph.svg" />
-  <img src="./assets/pacman-contribution-graph-dark.svg" width="100%" alt="Ilustración de Pac-Man sobre una cuadrícula de píxeles" />
-</picture>
+<img src="./assets/halo-game.svg" width="100%" alt="Escena de ciencia ficción con un soldado espacial verde y una luna con anillos" />
 
 <br />
 
