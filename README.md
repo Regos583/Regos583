@@ -6,7 +6,7 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
   <img src="./assets/languages.svg" width="390" alt="Tecnologías de desarrollo web" />
 </p>
 
-<img align="right" src="./assets/coder.svg" width="130" alt="Ilustración de un programador con las iniciales ER" />
+<img align="right" src="./assets/coder.svg" width="130" alt="Ilustración de un programador con las iniciales JA" />
 
 ### Mi stack
 
@@ -37,4 +37,4 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <br />
 
-Aplicación web para una papelería: catálogo, carrito, favoritos, pedidos e inventario. Proyecto universitario en equipo con **React + Vite**, una **API Express** y **SQLite**.
+
