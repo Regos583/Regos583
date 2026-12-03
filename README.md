@@ -21,11 +21,22 @@ Desarrollo aplicaciones web con **JavaScript, React y Node.js**.
 
 <br clear="both" />
 
-### Gears of War: E-Day ⚙️
+### 🎮 SELECT YOUR GAME
 
-<p align="center">
-  <img src="https://cdn.gearsofwar.com/gearsofwar/sites/2/2024/06/EDay_Logo_Media-66609119198c0.png" width="520" alt="Logo oficial de Gears of War: E-Day" />
-</p>
+<p align="center">PLAYER 1 // READY — ELIGE TU MISIÓN</p>
+
+<table>
+  <tr>
+    <th align="center">⚙️ GEARS OF WAR: E-DAY</th>
+    <th align="center">🛡️ HALO</th>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://cdn.gearsofwar.com/gearsofwar/sites/2/2024/06/EDay_Logo_Media-66609119198c0.png" width="360" alt="Logo oficial de Gears of War: E-Day" /></td>
+    <td align="center"><img src="./assets/halo-game.svg" width="360" alt="Escena de ciencia ficción inspirada en Halo, con un soldado espacial y una luna con anillos" /></td>
+  </tr>
+</table>
+
+<p align="center"><b>▶ START GAME</b> &nbsp; · &nbsp; PLAYER 1 READY</p>
 
 <br />
 
